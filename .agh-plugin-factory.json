@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "agh-xdpool",
+  "canonicalId": "npm:dsh-xdpool@3.5.8",
+  "sourceDigest": "sha256:2a537df34c97ef930afcf4417214f5394eac5926de1aed127ac8a0917f3325e5",
+  "candidateDigest": "sha256:ea958a2de680b6cc1bb85f54e6384bcf330148f49450539f99b301b26095954d"
+}
